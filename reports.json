@@ -1,5 +1,14 @@
 [
  {
+  "id": "20261124154352_NVDA",
+  "ticker": "NVDA",
+  "company": "NVIDIA Corporation",
+  "sector": "Technology",
+  "rating": "Cautious",
+  "consensus": -0.292,
+  "generated_at": "2026-11-24T15:44:43+00:00"
+ },
+ {
   "id": "20261123143609_NVDA",
   "ticker": "NVDA",
   "company": "NVIDIA Corporation",
