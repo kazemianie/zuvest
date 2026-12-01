@@ -1,5 +1,23 @@
 [
  {
+  "id": "20261201195235_SPY",
+  "ticker": "SPY",
+  "company": "State Street SPDR S&P 500 ETF Trust",
+  "sector": null,
+  "rating": "Neutral",
+  "consensus": 0.0,
+  "generated_at": "2026-12-01T19:55:11+00:00"
+ },
+ {
+  "id": "20261201195230_NVDA",
+  "ticker": "NVDA",
+  "company": "NVIDIA Corporation",
+  "sector": "Technology",
+  "rating": "Cautious",
+  "consensus": -0.28,
+  "generated_at": "2026-12-01T19:53:18+00:00"
+ },
+ {
   "id": "20261124154352_NVDA",
   "ticker": "NVDA",
   "company": "NVIDIA Corporation",
