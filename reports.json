@@ -1,5 +1,14 @@
 [
  {
+  "id": "20261202200632_INTC",
+  "ticker": "INTC",
+  "company": "Intel Corporation",
+  "sector": "Technology",
+  "rating": "Cautious",
+  "consensus": -0.362,
+  "generated_at": "2026-12-02T20:07:18+00:00"
+ },
+ {
   "id": "20261201195235_SPY",
   "ticker": "SPY",
   "company": "State Street SPDR S&P 500 ETF Trust",
